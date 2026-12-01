@@ -39,7 +39,7 @@ jobs:
         run: xmake repo -u
 
       - name: Update Project
-        run: xmake f -a x64 -m release -p windows -y
+        run: xmake f -a x64 -m release -p windows -y --native_block_catalog=catalog/bedrock_runtime_data
 
       - name: Build Project
         run: xmake -w -y
